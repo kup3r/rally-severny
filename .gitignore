@@ -1,0 +1,13 @@
+# Local upstream game, tests and generated fixtures
+minus-34*.html
+base.html
+basepart*
+demo*.html
+*.jpg
+*.webm
+*.mp4
+*.zip
+dist/
+node_modules/
+.DS_Store
+Thumbs.db

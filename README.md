@@ -1,10 +1,12 @@
 # Северный лес · Ралли
 
+**[Играть в браузере 🏁](https://kup3r.github.io/rally-severny/#rally=04F1B4B8)** · [Спринт 2,5 км](https://kup3r.github.io/rally-severny/#sprint)
+
 Локальный мод для [−34° v98](https://imperatoranton.github.io/severny-les/minus-34.html#rally=04F1B4B8) от imperatoranton. Вид из салона, зимняя ночь при −34 °C, летний день при +24 °C. Стартовый маршрут ралли — `04F1B4B8`. Для короткого заезда есть спринт на 2,5 км.
 
 ## Как поехать
 
-1. [Скачай ZIP](https://github.com/kup3r/rally-severny/archive/refs/heads/main.zip), распакуй и открой **index.html** в Chrome или Edge с поддержкой WebGL 2. Устанавливать Node.js для игры не нужно.
+1. [Открой гараж](https://kup3r.github.io/rally-severny/#rally=04F1B4B8) в браузере с WebGL 2. Для запуска с диска можно [скачать ZIP](https://github.com/kup3r/rally-severny/archive/refs/heads/main.zip), распаковать его и открыть **index.html**.
 2. Выбери машину стрелками или свайпом. Оставь код трассы прежним, чтобы проехать те же повороты в обоих сезонах. В поле также можно вставить ссылку на ралли.
 3. Нажми **«На старт»**. Для первого запуска нужен интернет. Игра загружается в браузер из репозитория автора, проверяется и сохраняется в IndexedDB при наличии свободного места. Если загрузка недоступна, выбери через «Об игре» локальную копию [minus-34.html v98](https://raw.githubusercontent.com/imperatoranton/severny-les/19f13db82081d08c0c120d6ce36ef8bc60a06659/minus-34.html).
 4. Чтобы сменить машину, открой паузу и нажми **«В гараж»**. На телефоне удобнее горизонтальная ориентация.
